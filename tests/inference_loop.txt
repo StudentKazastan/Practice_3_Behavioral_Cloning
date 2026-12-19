@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.1.1, pluggy-1.7.0
+rootdir: /workspace
+configfile: pytest.ini
+plugins: anyio-4.16.0, platformdirs-4.12.4
+collected 3 items
+
+tests/test_inference_loop.py ...                                         [100%]
+
+============================== 3 passed in 3.19s ===============================

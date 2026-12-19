@@ -1,0 +1,6 @@
+Episodes: 5
+Frames: 368
+FPS: 20
+Keys: dict_keys(['observation.images.front', 'observation.state', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'task'])
+Image: torch.Size([3, 84, 84])
+Action: torch.Size([8])
